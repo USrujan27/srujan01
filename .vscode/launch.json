@@ -1,0 +1,59 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "SingleInheritanceDemo",
+      "request": "launch",
+      "mainClass": "APPclass.java.week6.SingleInheritanceDemo",
+      "projectName": "srujan 01_74878285"
+    },
+    {
+      "type": "java",
+      "name": "pra1",
+      "request": "launch",
+      "mainClass": "myself.java.pra1",
+      "projectName": "srujan 01_74878285"
+    },
+    {
+      "type": "java",
+      "name": "pra",
+      "request": "launch",
+      "mainClass": "pra",
+      "projectName": "srujan 01_74878285"
+    },
+    {
+      "type": "java",
+      "name": "classcode",
+      "request": "launch",
+      "mainClass": "classcode",
+      "projectName": "srujan 01_74878285"
+    },
+    {
+      "type": "java",
+      "name": "HelloWorld",
+      "request": "launch",
+      "mainClass": "HelloWorld",
+      "projectName": "srujan 01_74878285"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "f:/srujan 01",
+      "program": "f:/srujan 01/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
